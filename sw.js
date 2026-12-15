@@ -1,4 +1,4 @@
-const CACHE = 'pixel-showdown-v4';
+const CACHE = 'pixel-showdown-v5';
 const ASSETS = ['./', './index.html', './manifest.json', './PNG%20image.png'];
 
 self.addEventListener('install', e => {
