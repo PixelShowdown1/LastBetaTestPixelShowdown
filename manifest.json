@@ -1,0 +1,19 @@
+{
+  "name": "Pixel Showdown",
+  "short_name": "Pixel Showdown",
+  "description": "Top-down pixel battle royale shooter against bots.",
+  "start_url": "/LastBetaTestPixelShowdown/",
+  "scope": "/LastBetaTestPixelShowdown/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#16241a",
+  "theme_color": "#16241a",
+  "icons": [
+    {
+      "src": "https://pixelshowdown1.github.io/LastBetaTestPixelShowdown/PNG%20image.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
